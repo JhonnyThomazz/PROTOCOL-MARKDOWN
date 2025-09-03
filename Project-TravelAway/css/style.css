@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 1;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Raleway', sans-serif;
+}
+
+body {
+    background-color: #2C314F;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    padding-left: 20px;
+    font-size: 1.5rem;
+    background-color: #2C314F;
+    color: #FDFCFD;
+    align-items: center;
+}
+
+ul {
+    white-space: nowrap;
+    display: flex;
+    align-self: center;
+    margin-right: 1000px;
+    gap: 30px;
+    list-style-type: none;
+    font-size: 25px;
+}
+
+
+section {
+    display: flex;
+    justify-content: left;
+    justify-content: space-around;
+}
+
+.destaque {
+    background-color: #FDFCFD;
+    color: #2C314F;
+}
+
+.titulo1 {
+    white-space: nowrap;
+    padding-left: 15px;
+    padding-right: 150px;
+    ;
+    padding-top: 20.5px;
+    display: flex;
+    justify-self: space-around;
+    font-size: 30px;
+    ;
+}
+
+.titulo2 {
+    padding-left: 50px;
+    color: #F8B17B;
+    font-size: 85px;
+    margin-bottom: -10px;
+    ;
+}
+
+.imagem1 {
+    display: flex;
+    justify-self: space-around;
+    margin-left: 90px;
+}
+
+.imagem2 img {
+    padding-top: 10px;
+    width: 600px;
+    margin-right: 50px;
+}
+
+.texto1 {
+    padding-left: 55px;
+    font-size: 1.8rem;
+    color: #FDFCFD;
+}
+
+.texto2 {
+    padding-top: 66px;
+    padding-left: 55px;
+    padding-bottom: 8px;
+    font-size: 1.2rem;
+    color: #FDFCFD;
+}
+
+.select {
+    text-decoration: underline;
+    text-decoration-color: #F8B17B;
+    text-decoration-thickness: 3px;
+}
+
+.login {
+    color: #F8B17B;
+    padding-left: 80px;
+}
+
+.button {
+    background-color: #F8B17B;
+    padding: 8px;
+    border-width: 8px;
+    border-radius: 1dvh;
+    color: #2C314F;
+}
+
+
+.appStr {
+    background-color: #FDFCFD;
+    color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 170px;
+    padding-right: 5px;
+    border-radius: 10px;
+    gap: 2px;
+    font-size: 14px;
+    float: right;
+    margin-right: 70px;
+}
+
+.playStr {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 170px;
+    padding-right: 5px;
+    border-radius: 10px;
+    gap: 2px;
+    font-size: 14px;
+    float: right;
+    margin-right: 15px;
+}
+
+.appStr:hover{
+    background-color: #F8B17B;
+    color: #2C314F;
+}
+.playStr:hover{
+    background-color: #F8B17B;
+    color: #2C314F;
+}
+.appStr:active{
+    background-color: #2C314F;
+    color:#F8B17B;
+}
+.playStr:active{
+    background-color: #2C314F;
+    color:#F8B17B;
+}
+.credits{
+    padding-top: 50px;
+    text-align: center;
+    color: #F8B17B;
+    text-decoration: underline;
+}
